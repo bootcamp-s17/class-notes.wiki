@@ -95,3 +95,56 @@ DESCRIPTION
     * If a path to a different directive is not specified, `mv` works as a renaming command.
 * `$ mv {fileName} {Path}`
     * When a new path is specified, the designated file will be moved from the current working directive to the new location
+
+### Protips
+
+### Print Working Directory: pwd
+<p> pwd allows you to see the full working path of your current directory</p>
+
+```
+User:someRandomFile User$ pwd
+/Users/User/someDirectory/someRandomFile
+
+```
+
+To have the full path always displaying, we can edit our .bash_profile.
+
+Check to see if you have a `.bash_profile`
+
+```
+$ cd ~
+$ ls -a
+```
+
+If `.bash_profile` does not exist, create it in your home directory with touch!
+
+```
+touch .bash_profile
+```
+
+Open your `.bash_profile` with your preferred text editor and add the following snippet to your file.
+
+```
+# Shows route path in terminal
+export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
+```
+
+After editing we need to reload our `.bash_profile` in order to see the effects.
+
+```
+source ~/.bash_profile
+```
+
+### Writing an Alias
+<p>Establish shorthand commands to make your life simpler while using the terminal. Add aliases to your `.bash_profile` and reload to get your shortcuts working</p>
+
+Alias Syntax
+```
+alias aliasName='command you want fired'
+```
+
+**Example**
+```
+# opens google chrome by typing chrome
+alias chrome='open ~/../../Applications/Google\ Chrome.app/'
+```
