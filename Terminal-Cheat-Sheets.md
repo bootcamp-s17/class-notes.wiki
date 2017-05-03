@@ -1,4 +1,5 @@
 ### Cheat Sheet for Terminal Commands!
+<p>This guide is made to provide a list of commonly used terminal commands with a brief description.</p>
 
 #### Manual: man
 <p>For all the commands below, we can use the `man` command to view awesome documentation/info. This command provides you with the name, synopsis, description, and a list of flags that can be attached.</p>
@@ -86,3 +87,11 @@ DESCRIPTION
     * Deletes file
 * `$ rm -rf {directoryName}`
     * For directories we need to use the r and f flags. r stands for recursive, anytime you are trying to remove a folder with contents, you must use r. f stands for force, to force remove directive. Use `man rm` for more info!
+
+#### Move or Rename: mv
+<p>Move files and directories to new directives or rename them in the working directory.</p>
+
+* `$ mv {fileName} {newFileName}`
+    * If a path to a different directive is not specified, `mv` works as a renaming command.
+* `$ mv {fileName} {Path}`
+    * When a new path is specified, the designated file will be moved from the current working directive to the new location
