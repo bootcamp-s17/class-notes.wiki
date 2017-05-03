@@ -2,7 +2,7 @@
 <p>This guide is made to provide a list of commonly used terminal commands with a brief description.</p>
 
 #### Manual: man
-<p>For all the commands below, we can use the `man` command to view awesome documentation/info. This command provides you with the name, synopsis, description, and a list of flags that can be attached.</p>
+<p>For all the commands below, we can use the man command to view awesome documentation/info. This command provides you with the name, synopsis, description, and a list of flags that can be attached.</p>
 
 **Example**
 ```
@@ -27,7 +27,7 @@ DESCRIPTION
 ```
 
 #### Change Directory: cd
-<p>Change directories with **cd** by specifying paths.</p>
+<p>Change directories with cd by specifying paths.</p>
 
 * `$ cd ~ (or $HOME)`
     * goes to home directory
@@ -136,7 +136,7 @@ source ~/.bash_profile
 ```
 
 ### Writing an Alias
-<p>Establish shorthand commands to make your life simpler while using the terminal. Add aliases to your `.bash_profile` and reload to get your shortcuts working</p>
+<p>Establish shorthand commands to make your life simpler while using the terminal. Add aliases to your .bash_profile and reload to get your shortcuts working</p>
 
 Alias Syntax
 ```
